@@ -1,0 +1,12 @@
+PAYMENT APP PWA V2.0 — NO ROAD TAX
+
+Upload these files to the ROOT of your GitHub Pages repository (same level, no icons folder):
+- index.html
+- manifest.webmanifest
+- sw.js
+- payment-icon-192.png
+- payment-icon-512.png
+
+Default values: Service fee ₱720.50, Surcharge fee ₱65.00, Total ₱785.50. Road Tax Fee has been removed.
+
+After committing, open your GitHub Pages site in Chrome, refresh, then install/open the app.
