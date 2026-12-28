@@ -1,12 +1,9 @@
-PAYMENT APP PWA V2.0 — NO ROAD TAX
+PAYMENT APP — LOGO FIXED V3
 
-Upload these files to the ROOT of your GitHub Pages repository (same level, no icons folder):
-- index.html
-- manifest.webmanifest
-- sw.js
-- payment-icon-192.png
-- payment-icon-512.png
+Upload ALL files and folders in this package to the same GitHub Pages folder (the /785/ repository folder). Keep the paths unchanged.
 
-Default values: Service fee ₱720.50, Surcharge fee ₱65.00, Total ₱785.50. Road Tax Fee has been removed.
+Files: index.html, manifest.webmanifest, sw.js, icons/payment-icon-192.png, icons/payment-icon-512.png.
 
-After committing, open your GitHub Pages site in Chrome, refresh, then install/open the app.
+After uploading, open https://yker78.github.io/785/ in Chrome. Refresh the page. If an older app/shortcut is already installed, remove that old shortcut first, then use Chrome menu > Install app (or Add to Home screen).
+
+The app must be served over HTTPS. This is a front-end demo; it does not process real payments.
